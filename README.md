@@ -21,9 +21,9 @@
 ## Ảnh minh họa kết quả
 
 ### 1. Khu vực thêm mới Sinh viên (Backend)
-![Backend CPT và Meta Box](Link_anh_chup_man_hinh_backend_cua_ban_tai_day)
+![Backend CPT và Meta Box]("C:\Users\ACER\OneDrive\Hình ảnh\Screenshots\Ảnh chụp màn hình 2026-03-30 192007.png")
 *(Ghi chú: Ảnh chụp màn hình giao diện nhập liệu Sinh viên)*
 
 ### 2. Bảng hiển thị Sinh viên (Frontend)
-![Frontend Shortcode Table](Link_anh_chup_man_hinh_frontend_cua_ban_tai_day)
+![Frontend Shortcode Table]("C:\Users\ACER\OneDrive\Hình ảnh\Screenshots\Ảnh chụp màn hình 2026-03-30 192323.png")
 *(Ghi chú: Ảnh chụp màn hình bảng danh sách hiển thị ngoài page)*
